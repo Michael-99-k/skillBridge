@@ -3,7 +3,7 @@ import useFetch from "../../../hook/useFetch";
 
 const JobSection = () => {
 
-    const { loading, error, allData: jobs } = useFetch("http://localhost:4000/jobs");
+    const { loading, error, allData: jobs } = useFetch("${import.meta.env.VITE_API_URL}/api/v1/jobs/published");
 
     return (
         <div>

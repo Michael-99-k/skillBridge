@@ -1,4 +1,4 @@
-const API = "http://localhost:4000/api/v1";
+const API = `${import.meta.env.VITE_API_URL}/api/v1`;
 
 export const login = async (email, password) => {
   const res = await fetch(`${API}/auth/login`, {

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
 
-const API = "http://localhost:4000/api/v1";
+const API = `${import.meta.env.VITE_API_URL}/api/v1`;
 
 const JobPost = () => {
   const navigate = useNavigate();

@@ -7,7 +7,7 @@ import { MdCancel } from "react-icons/md";
 const AllJobs = () => {
 
     const { allData: jobs, loading, error } = useFetch(
-        "http://localhost:4000/jobs"
+        ${import.meta.env.VITE_API_URL}/api/v1/jobs/published
     );
 
     const [search, setSearch] = useState("");

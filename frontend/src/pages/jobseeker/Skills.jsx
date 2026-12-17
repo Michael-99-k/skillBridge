@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { MdCode, MdSchool, MdEdit, MdDelete, MdClose } from "react-icons/md";
 import toast from "react-hot-toast";
 
-const API = "http://localhost:4000/api/v1/portfolio";
+const API = `${import.meta.env.VITE_API_URL}/api/v1/portfolio`;
 
 const Skills = () => {
   const [skills, setSkills] = useState([]);

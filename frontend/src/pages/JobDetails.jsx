@@ -8,7 +8,7 @@ import { IoBriefcaseOutline } from "react-icons/io5";
 const JobDetails = () => {
 
     const { id } = useParams();
-    const { allData: job, error, loading } = useFetch(`http://localhost:4000/jobs/${id}`);
+    const { allData: job, error, loading } = useFetch(`${import.meta.env.VITE_API_URL}/api/v1/jobs/published/${id}`);
 
 
     return (

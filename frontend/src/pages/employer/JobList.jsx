@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import toast from "react-hot-toast";
 
-const API = "http://localhost:4000/api/v1";
+const API = `${import.meta.env.VITE_API_URL}/api/v1`;
 
 const JobList = () => {
   const [jobs, setJobs] = useState([]);
