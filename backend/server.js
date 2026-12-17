@@ -20,6 +20,7 @@ app.use(cors({
   origin: [
     "http://localhost:5173",
     "https://skill-bridge-nu-kohl.vercel.app",
+    "https://skill-bridge-eta-peach.vercel.app",
   ],
   credentials: true,
 }));
