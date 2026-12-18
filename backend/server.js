@@ -16,14 +16,22 @@ const app = express();
 app.use(express.json());
 app.use(cookieParser());
 
-app.use(cors({
-  origin: [
-    "http://localhost:5173",
-    "https://skill-bridge-nu-kohl.vercel.app",
-    "https://skill-bridge-eta-peach.vercel.app",
-  ],
-  credentials: true,
-}));
+app.use(
+  cors({
+    origin: function (origin, callback) {
+      if (
+        !origin ||
+        origin === "http://localhost:5173" ||
+        origin.endsWith(".vercel.app")
+      ) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"));
+      }
+    },
+    credentials: true,
+  }),
+);
 
 const MYPORT = process.env.PORT || 10000;
 
